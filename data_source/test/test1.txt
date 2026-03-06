@@ -1,0 +1,59 @@
+bonjour, 
+
+ici c'est un test pour tester mon rag, l'autocomplétion devrait me donner un bon gros texte : 
+
+Pour retracer la généalogie complète du concept de "Sujet" et partant de la "Subjectivité", il faut partir de l'hupokeimenon grec qui signifie littéralement "couché en dessous". Traduit en latin par "subjectum", participe passé de "subjicere" (jeter dessous), il est synonyme de "substantia", dérivé de "substare" (se tenir dessous) et désigne le substrat ou la chose même dont on parle et à laquelle on attribue des qualités. En ce sens, le sujet est bien ce qu'il faut supposer en-dessous pour pouvoir dire quelque chose dessus ou à son sujet. D'où la définition célèbre d'Aristote : "Le sujet, c'est ce dont tout le reste est affirmé, et qui n'est plus lui-même affirmé d'autre chose". Rappelons aussi qu'au couple substance/accident ainsi formé répond l'opposition logique sujet/prédicat, tout aussi classique. Bref le sujet est ce dont il est question, la référence fondamentale. N'oublions pas enfin que l' "ancien" sujet substantiel est susceptible d'objectivation scientifique (le "patient" du chirurgien) et d'assujettissement politique (le "sujet du roi"). Au plan psychologique, l'expression "être sujet au vertige" par exemple révèle toute l'ambiguïté sémantique du mot (cette duplicité sujet/subjectivité que l'on retrouvera partout) : ce qui est bien "subjectif" c'est de faire l'expérience personnelle du vertige (comme la nausée, cela ne se partage pas) ; mais je suis également "sujet" (parmi d'autres) au sens de subjectum lorsque le vertige est chez moi une disposition permanente, de sorte que je lui sert passivement de terrain ou de support.
+
+→ c'est le sujet au sens grammatical du terme (qui a ensuite été élargi).
+
+
+Pourtant, au sens moderne, le "sujet de la subjectivité" (si l'on ose dire) n'est pas tant celui dont on parle que celui qui parle.
+
+→ c'est le sujet entendu comme personne, individu.
+
+Loin d'évoquer la passivité d'un support ou d'un substrat, le mot est plutôt synonyme d'action et de liberté, de conscience, d'individualité et d'originalité, etc. Avec Michel Foucault on définira plus précisément la subjectivité par une forme commune et invariante comme telle à travers ses phases et ses figures, en l'occurrence la forme du rapport à soi. Connotant peut-être davantage vers l' "intériorité", on peut aussi proposer des formules comme "expérience en première personne" ou "expérience de soi". Il n'y a plus d'un côté le sujet et de l'autre les qualités qu'il supporte, il y a un sujet capable d' "auto-référence", capable de se référer à soi et de dire par exemple "je suis moi" ou "je suis celui-là même qui dit : "je". Capable donc, grammaticalement, de se dédoubler en un "je" et un "moi". La subjectivité "vraie" n'est pas dans l'une ou l'autre de ces deux instances, mais dans leur duplicité ou leur circularité même, la circularité étant ce qui caractérise et identifie sujet et subjectivité. Revenons aux sens premiers de ces termes. En commençant par le sujet. Si l'on dit que toute propriété est propriété de quelque chose, ce quelque chose qu'on appelle sujet pourrait-il exister "en soi" en dehors de toutes ses propriétés ? Il n'y a pas de sujet pur, mais d'emblée une dualité nécessaire sujet/attribut. Et surtout, ne faut-il pas supposer quelqu'un - un sujet : mais cette fois au sens de subjectivité - pour décider, prendre "sur lui" d'attribuer ces qualités au (premier) sujet ? Inversement, la subjectivité où "je" fais l'expérience de "moi" ne fait-elle pas précisément de ce "moi" un sujet au sens de substrat ? quelque chose qui "réside là en-dessous" et qu'il m'est loisible par exemple d'examiner, d'étudier, de peindre ou de plaindre ? D'ailleurs la substantification du sujet peut se produire au niveau du "moi" comme au niveau du "je". C'est aussi bien (et d'abord) leur unité classique, leur confusion dans le cogito à titre de "chose pensante", qui assume à tout le moins cette fonction d'invariance.
+
+ 
+
+C'est le philosophe anglais Locke qui invente en 1690 le terme de "consciousness", distinct de la conscience morale, pour définir ce qui fait l'unité de la personne "qui peut se considérer soi-même comme une même chose pensante en différents temps et lieux."[1]
+
+ 
+
+→ Texte d'introduction : Locke, Essai philosophique concernant l'entendement humain, Livre II, Ch. 27, p. 264.
+
+
+Ni une chose, ni un ordinateur, ni même un animal ne peuvent se dire : "C'est moi qui suis en train de lire cette page". Seul un sujet peut le faire. Mais quels sont les attributs qui permettent de dire d'un être qu'il est un sujet ?
+
+ 
+
+Le terme "sujet" se définit par opposition à celui d' "objet", lequel signifie dans son sens premier : tout ce qui affecte les sens, et plus particulièrement ce qui est présenté à la vue. L'objet, c'est donc ce qui est perçu par l'intermédiaire de la sensibilité, et parallèlement, le sujet serait donc cet être capable de percevoir des "objets", c'est-à-dire autre chose que lui-même (cela implique donc qu'il y ait distinction entre le soi et le non-soi : cf. la question de l'identité biologique, par exemple en immunologie). Mais, dans ce cas, il nous faudrait revenir sur notre première affirmation. En effet, un animal n'est-il pas capable d'opérer la distinction entre un monde d'objets (ce qui n'est pas lui), et son propre corps ? Pourtant, et ce malgré la tendance de certains biologistes contemporains, il nous est difficile d'assimiler l'animal à un sujet, et encore moins l'ensemble des êtres vivants. La réflexion philosophique ne nous a-t-elle pas en effet légué une conception plus spécifique du sujet ?
+
+Ainsi,pour être sujet, il faut d'abord être doté d'une conscience. Le mot "conscience" vient du latin cum scientia qui signifie "accompagné de savoir". On peut toutefois distinguer au moins trois sens de ce mot :
+
+ 
+
+1.La conscience d'un point de vue strictement psychologique : perdre conscience, être inconscient au sens d'avoir perdu connaissance. Ces expressions renvoient à la conscience comme à une chose qu'on possède et qu'on peut perdre.
+
+2.La conscience comme la connaissance de quelque chose : prendre conscience de quelque chose, être conscient d'une chose, avoir conscience de telle ou telle chose, soit en soi, soit en dehors de soi. Dans ces expressions, avoir conscience signifie connaître ou penser.
+
+{C}3.{C}La conscience comme conscience morale : avoir mauvaise conscience, avoir un problème ou un cas de conscience, agir en son âme et conscience, être consciencieux, avoir la conscience tranquille. Et dans le même ordre d'idée, être inconscient, c'est-à-dire agir au mépris de la prudence, dans l'ignorance des risques qu'on court ou fait courir aux autres…
+
+ 
+
+Les deux premiers sens constituent ce que l'on pourrait appeler la "conscience théorique" ou psychologique. Celle-ci peut être définie comme la perception que nous avons de nous-même et du monde extérieur. Lalande la définit ainsi dans son dictionnaire philosophique :
+
+ 
+
+"La conscience est la connaissance plus ou moins claire qu’un sujet possède de ses états, de ses pensées et de lui-même."
+
+ 
+
+Ou comme le précise Popper :
+
+ 
+
+"Pour définir brièvement la conscience de soi, on pourrait dire que c'est la perception intérieure de l'être vivant non seulement dans son monde, ce qui correspondrait à la simple conscience, mais aussi vis-à-vis du monde. Par la conscience de soi, l'individu fait l'expérience du monde et en même temps de lui-même en tant qu'objet de ce monde, il est conscient à la fois de son expérience subjective et de sa propre existence, autrement dit, réflexion double, mode d'expérience duelle de l'existence une et indivisible de l'individu"[2].
+
+ 
+
+Ainsi définie, la conscience peut-être scindée en deux, dans la mesure où l'on peut distinguer une conscience "directe" ou "immédiate", et une conscience "réfléchie". Gerald M. Edelman, parle quant à lui de conscience primaire et de conscience d'ordre supérieur.
